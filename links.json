@@ -154,7 +154,8 @@
       "quiz_gC": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990133",
       "quiz_sB": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990139",
       "pre_gC": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990512",
-      "pre_sB": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990517"
+      "pre_sB": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990517",
+      "sample": "https://colab.research.google.com/github/aonoa68/joho-katsuyo/blob/main/colab/10_sample.ipynb"
     },
     "11": {
       "notebook": "https://colab.research.google.com/github/aonoa68/joho-katsuyo/blob/main/colab/11_page_finish.ipynb",

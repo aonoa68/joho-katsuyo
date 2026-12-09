@@ -5,6 +5,7 @@
 <!-- LINKS:START -->
 !!! info "今日のリンク"
     - [📓 ノートブックを開く（Colab）](https://colab.research.google.com/github/aonoa68/joho-katsuyo/blob/main/colab/10_page_build.ipynb)
+    - [🧩 授業で作る見本（デモで使ったノートブック）](https://colab.research.google.com/github/aonoa68/joho-katsuyo/blob/main/colab/10_sample.ipynb) … **写すためのものではありません。**自分のデータで書いてください
     - [📄 今日の資料](https://aonoa68.github.io/joho-katsuyo/template/report.html)
     - [🎯 ドリル](https://aonoa68.github.io/joho-katsuyo/week12-rubric/)
     - [⏱ 冒頭テスト（木3・グC）](https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990512) … **成績には入りません**
@@ -36,6 +37,12 @@
 - できたHTMLを見て、**見出しの入れ子＝文章の構造**であることを確かめる
 - **公開前チェック**（ノートブックの `check()`）── **課題10のチェックリストとほぼ同じものです。**いま通せば、**何が足りないかが分かります**
 - 🔴 **このページが、そのまま第13回（1/7・1/8）の発表の資料になります。**できたら右上の「**発表モード**」を1回押してみる（**見出し＝スライド1枚**）
+
+!!! note "🧩 「授業で作る見本」について"
+    **今日のリンクにある見本は、授業の最初に一緒に作るものです。**中身は**学食のデータ**で、みなさんの班のデータとは違います。
+
+    🔴 **写すためのものではありません。**見るのは**形**です ── どの欄に何を書くか、文の長さはどれくらいか、限界には何を書くか。
+    **本文がこの見本のままだと、その項目の点は入りません。**
 - 授業末20分：**ふりかえりテスト**（成績には入りません。終わったらその場で解説します）
 
 !!! tip "「限界」とは ―― 第8回の「言えないこと」と同じもの"
