@@ -1333,6 +1333,28 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        列名をコピーすると、セルの中身がまるごと入る
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ヒストグラムの棒が、横軸の目盛と揃わない
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1496,7 +1518,7 @@
   <span class="md-ellipsis">
     
   
-    第11回 ページの仕上げと公開
+    第11回 ページの仕上げと発表の準備
   
 
     
@@ -1799,6 +1821,28 @@
     <span class="md-ellipsis">
       
         6. 🔴 最後に ―― これはエラーが出ない
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        列名をコピーすると、セルの中身がまるごと入る
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ヒストグラムの棒が、横軸の目盛と揃わない
       
     </span>
   </a>
@@ -2127,6 +2171,15 @@
 <p><strong>AIに計算させてよい。</strong>ただし、<strong>自分のセルの出力と見比べてから書く。</strong>
 見比べられる形で残っていないものは、まだ結果ではない。</p>
 </blockquote>
+<h2 id="_4">列名をコピーすると、セルの中身がまるごと入る<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<p>Colabでは、<strong>範囲を選んで右クリック→「コピー」</strong>を押すと、<strong>セル全体</strong>がコピーされます。
+そのまま貼り付けると <code>col = "ここに列名"</code> が置き換わらず、セルの中身がまるごと挿入されます。</p>
+<p><strong>選んだ文字だけをコピーするには <code>Ctrl + C</code>（Macは <code>⌘ + C</code>）。</strong>
+右クリックから選ぶときは「<strong>選択した内容をコピーする</strong>」です。</p>
+<h2 id="_5">ヒストグラムの棒が、横軸の目盛と揃わない<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<p><code>bins=15</code> は「範囲を15等分する」指定で、<strong>目盛の位置とは関係なく</strong>区切られます。
+<strong>棒の境目が目盛と合っていなくても、失敗ではありません。</strong>
+キリのよい区切りにしたいときは <code>bins=range(0, 121, 10)</code> のように書きます。</p>
 
 
 
