@@ -173,7 +173,7 @@
       "pre_sB": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990518"
     },
     "12": {
-      "notebook": "",
+      "notebook": "https://colab.research.google.com/github/aonoa68/joho-katsuyo/blob/main/colab/12_report.ipynb",
       "data": "",
       "material": "https://aonoa68.github.io/joho-katsuyo/week13-citation/",
       "drill": "",
