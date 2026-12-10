@@ -41,7 +41,10 @@
   body.pm-on{font-size:min(3.4vh,34px)}
   body.pm-on h1{font-size:1.5em;margin:0 0 .2em}
   body.pm-on h2{font-size:1.3em;margin:0 0 .4em}
-  body.pm-on .meta{font-size:.6em}
+  body.pm-on .meta{font-size:.8em}
+  body.pm-on .pm-title{display:flex;flex-direction:column;justify-content:center;min-height:70vh}
+  body.pm-on .pm-title h1{font-size:2.1em;line-height:1.35}
+  body.pm-on .pm-title .meta{font-size:1.1em;margin-top:1.2em}
   body.pm-on .lead{display:none}
   body.pm-on footer{display:none}
   body.pm-on p{margin:0 0 .5em}
@@ -131,7 +134,7 @@
       if (el.id === 'pm-bar' || el.id === 'pm-btn') return;
       if (el.tagName === 'H2' || cur === null){
         cur = document.createElement('div');
-        cur.className = 'pm-slide';
+        cur.className = 'pm-slide' + (slides.length === 0 ? ' pm-title' : '');
         slides.push(cur);
         mainEl.insertBefore(cur, el);
       }
@@ -156,10 +159,18 @@
     var imgH = 50 * imgScale;          // 図の高さ（画面の高さに対する割合）
     document.body.style.fontSize = size + 'px';
     document.body.style.setProperty('--pm-imgh', imgH + 'vh');
-    while (mainEl.scrollHeight > room && size > 11 && guard++ < 30){
+
+    // 🔴 まず文字だけ縮める。図は大きいまま残す
+    //    （文章が多いスライドで図が道連れに小さくなるのを防ぐ）
+    while (mainEl.scrollHeight > room && size > 13 && guard++ < 30){
       size = size * 0.94;
       document.body.style.fontSize = size + 'px';
-      document.body.style.setProperty('--pm-imgh', (imgH * size / baseSize) + 'vh');
+    }
+    // それでも収まらないときだけ、図も縮める
+    var shrink = 1;
+    while (mainEl.scrollHeight > room && shrink > 0.45 && guard++ < 60){
+      shrink = shrink * 0.94;
+      document.body.style.setProperty('--pm-imgh', (imgH * shrink) + 'vh');
     }
   }
   function show(i){
