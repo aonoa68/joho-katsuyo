@@ -54,10 +54,18 @@ NOTES = {
     "quiz_sB": "**成績には入りません**",
 }
 
+# 🔴 回ごとにラベルを差し替える。第11回は新しいノートブックを作らない
+#    （第10回に作った自分のコピーを開き直す）ので、「ノートブックを開く」では誤解される。
+LABEL_OVERRIDES = {
+    "11": {"notebook": "📓 第10回のノートブック（仕上げが途中の人だけ）"},
+}
+
 def block(week: str) -> str:
     w = CFG["weeks"].get(week, {})
+    ov = LABEL_OVERRIDES.get(week, {})
     rows = []
     for key, label in LABELS:
+        label = ov.get(key, label)
         url = (w.get(key) or "").strip()
         if url:
             note = NOTES.get(key)
