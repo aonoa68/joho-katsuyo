@@ -171,7 +171,8 @@
       "quiz_gC": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990134",
       "quiz_sB": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990140",
       "pre_gC": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990513",
-      "pre_sB": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990518"
+      "pre_sB": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990518",
+      "drive": ""
     },
     "12": {
       "notebook": "https://colab.research.google.com/github/aonoa68/joho-katsuyo/blob/main/colab/12_report.ipynb",
@@ -203,7 +204,8 @@
       "quiz_gC": "",
       "quiz_sB": "",
       "pre_gC": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990515",
-      "pre_sB": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990520"
+      "pre_sB": "https://moodle.hokusei.ac.jp/mod/quiz/view.php?id=990520",
+      "drive": ""
     },
     "14": {
       "notebook": "",
