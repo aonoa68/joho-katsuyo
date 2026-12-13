@@ -42,19 +42,23 @@
   body.pm-on h1{font-size:1.5em;margin:0 0 .2em}
   body.pm-on h2{font-size:1.3em;margin:0 0 .4em}
   body.pm-on .meta{font-size:.8em}
-  body.pm-on .pm-title{display:flex;flex-direction:column;justify-content:center;min-height:70vh}
   body.pm-on .pm-title h1{font-size:2.1em;line-height:1.35}
   body.pm-on .pm-title .meta{font-size:1.1em;margin-top:1.2em}
   body.pm-on .lead{display:none}
   body.pm-on footer{display:none}
   body.pm-on p{margin:0 0 .5em}
   body.pm-on figure{margin:.5em 0}
-  body.pm-on figure img{height:var(--pm-imgh,50vh);width:auto;max-width:100%}
+  body.pm-on figure img{height:var(--pm-imgh,50vh);width:auto;max-width:100%;display:block;margin:0 auto}
+  body.pm-on figure figcaption{text-align:center}
   body.pm-on figcaption{font-size:.55em}
   body.pm-on .note{font-size:1em;padding-left:.5em}
   body.pm-on table{font-size:.8em}
   body.pm-on .pm-slide{display:none}
-  body.pm-on .pm-slide.pm-cur{display:block}
+  /* 🔴 いま出しているスライドは、画面の高さいっぱいを使い、中身を縦の真ん中に置く。
+     上寄せだと、文章の短いスライドで下が大きく空き、文字も小さく見える。
+     （display は下の .pm-slide{display:none} より後ろに書かないと効かない） */
+  body.pm-on .pm-slide.pm-cur{display:flex;flex-direction:column;justify-content:center;
+                              min-height:var(--pm-room,80vh)}
   @media print{#pm-btn,#pm-bar{display:none}}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:var(--sub);font-size:13px}
 </style>
@@ -159,6 +163,9 @@
     var imgH = 50 * imgScale;          // 図の高さ（画面の高さに対する割合）
     document.body.style.fontSize = size + 'px';
     document.body.style.setProperty('--pm-imgh', imgH + 'vh');
+    // 🔴 測るあいだは中央寄せの下敷き（min-height）を外す。
+    //    外さないと、中身がどれだけ小さくても高さが画面いっぱいになり、測れない。
+    document.body.style.setProperty('--pm-room', '0px');
 
     // 🔴 まず文字だけ縮める。図は大きいまま残す
     //    （文章が多いスライドで図が道連れに小さくなるのを防ぐ）
@@ -172,6 +179,23 @@
       shrink = shrink * 0.94;
       document.body.style.setProperty('--pm-imgh', (imgH * shrink) + 'vh');
     }
+
+    // 🔴 逆に、余っているなら大きくする。
+    //    文章の短いスライドが、画面の上のほうに小さく出てしまうのを防ぐ。
+    //    教室の後ろの席から読めるかどうかは、ここで決まる。
+    var grow = 0;
+    while (mainEl.scrollHeight < room * 0.86 && size < 46 && grow++ < 30){
+      size = size * 1.06;
+      document.body.style.fontSize = size + 'px';
+    }
+    // 行き過ぎたら1段だけ戻す
+    if (mainEl.scrollHeight > room){
+      size = size / 1.06;
+      document.body.style.fontSize = size + 'px';
+    }
+
+    // 測り終わったので、中央寄せの下敷きを戻す
+    document.body.style.setProperty('--pm-room', room + 'px');
   }
   function show(i){
     idx = Math.max(0, Math.min(i, slides.length - 1));
