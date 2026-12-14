@@ -1,0 +1,13 @@
+/* 注意枠（admonition / details）の中の文字を、本文と同じ大きさにする。
+   Material の既定は .64rem（12.8px）で、本文 .8rem（16px）より小さい。
+   この授業では注意枠に必須の説明を書いているので、小さいと補足に見えてしまう。 */
+.md-typeset .admonition,
+.md-typeset details {
+  font-size: .8rem;
+}
+
+/* 手順の見出し（#### 手順1 …）が本文と同じ大きさだと、区切りに見えない */
+.md-typeset h4 {
+  font-size: .95rem;
+  margin-top: 1.4em;
+}

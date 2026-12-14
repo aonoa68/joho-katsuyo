@@ -18,7 +18,7 @@
         <link rel="prev" href="../week10/">
       
       
-        <link rel="next" href="../week12/">
+        <link rel="next" href="../week11-ai/">
       
       
         
@@ -54,6 +54,8 @@
         <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
       
     
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
     
     <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
@@ -1426,10 +1428,43 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#4ai" class="md-nav__link">
+  <a href="#1-colab1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4つのAIに、同じファイルを入れて、ぜんぶ開いて確かめました
+        手順1 🔴 渡す前に、氏名を消す ―― Colabで1行直すだけです
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手順2 🔴 渡すファイルが、自分たちのものか確かめる
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手順3 AIに添付して、整えてもらう
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手順4 🔴 返ってきたら、自分で開いて確かめる
       
     </span>
   </a>
@@ -1448,7 +1483,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#4" class="md-nav__link">
+  <a href="#4_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         よくある「読めない」4つ
@@ -1555,6 +1590,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../week11-ai/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    第11回 資料 AIによる仕上げ例
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -1780,10 +1843,43 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#4ai" class="md-nav__link">
+  <a href="#1-colab1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        4つのAIに、同じファイルを入れて、ぜんぶ開いて確かめました
+        手順1 🔴 渡す前に、氏名を消す ―― Colabで1行直すだけです
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手順2 🔴 渡すファイルが、自分たちのものか確かめる
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手順3 AIに添付して、整えてもらう
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        手順4 🔴 返ってきたら、自分で開いて確かめる
       
     </span>
   </a>
@@ -1802,7 +1898,7 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#4" class="md-nav__link">
+  <a href="#4_1" class="md-nav__link">
     <span class="md-ellipsis">
       
         よくある「読めない」4つ
@@ -2006,197 +2102,9 @@
 </div>
 <h2 id="_2">やること<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
 <h3 id="1-730">1. 🔴 見た目をよくする（7–30分）<a class="headerlink" href="#1-730" title="Permanent link">&para;</a></h3>
-<p><strong>AIにHTMLを渡して、発表用に整えてもらえます。</strong></p>
-<p>🔴 <strong>貼り付けるのではなく、<code>report.html</code> のファイルをそのままアップロードしてください。</strong>
-<code>report.html</code> は<strong>図が中に埋め込まれているので、25万文字くらいあります。</strong>
-<strong>コピーして貼る方法は、現実的ではありません。</strong></p>
-<p><strong>頼み方は、これだけで通じます。</strong></p>
-<p><img alt="AIの入力欄に report.html を添付し、「このHTMLを、発表用に見やすくしてください。」と書いた画面" src="../img/week11/ai_attach.png" /></p>
-<h4 id="4ai">4つのAIに、同じファイルを入れて、ぜんぶ開いて確かめました<a class="headerlink" href="#4ai" title="Permanent link">&para;</a></h4>
-<p><strong>同じ <code>report.html</code> を、同じ頼み方で入れた結果です。</strong>（2026年12月14日に確かめました）</p>
-<table>
-<thead>
-<tr>
-<th></th>
-<th>渡し方</th>
-<th><strong>自分の図</strong></th>
-<th><strong>題名</strong></th>
-<th><strong>本文</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>ChatGPT</strong></td>
-<td>HTMLをそのまま添付</td>
-<td>✅ そのまま</td>
-<td>✅ そのまま</td>
-<td>✅ 残る</td>
-</tr>
-<tr>
-<td><strong>Claude</strong></td>
-<td>HTMLをそのまま添付</td>
-<td>✅ そのまま</td>
-<td>✅ そのまま</td>
-<td>✅ 残る</td>
-</tr>
-<tr>
-<td><strong>Gemini</strong></td>
-<td>HTMLをそのまま添付</td>
-<td>✅ そのまま</td>
-<td>✅ そのまま</td>
-<td>✅ 残る</td>
-</tr>
-<tr>
-<td><strong>NotebookLM</strong></td>
-<td>🔴 <strong>HTMLは不可</strong>。文章＋図</td>
-<td>✅ 使われる</td>
-<td>変わる</td>
-<td>スライドになる</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Copilot（大学のアカウント）も使えます。</strong>入れたものが学習に使われないので、そこは安心です。
-ただし 🔴 <strong>12月14日に試したときは、ファイルを添付すると送信ボタンが押せませんでした。</strong>
-（HTMLでもPDFでも画像でも同じ。添付をやめると押せるようになります）
-<strong>押せなかったら、それはあなたのせいではありません。</strong>別のAIを使ってください。</p>
-<p><strong>実物を置いてあります。</strong>ブラウザで開いて、右上の「発表モード」を押してみてください。</p>
-<p><strong>画像をクリックすると、実物が開きます。</strong></p>
-<div class="grid cards">
-<ul>
-<li>
-<p><a href="../demo/00_moto.html"><img alt="元のページ" src="../demo/thumb/00_moto.png" /></a></p>
-<p><strong>元のページ</strong>（AIに入れる前）</p>
-<p>第10回で作ったまま。</p>
-</li>
-<li>
-<p><a href="../demo/01_chatgpt.html"><img alt="ChatGPT が整えたもの" src="../demo/thumb/01_chatgpt.png" /></a></p>
-<p><strong>ChatGPT が整えたもの</strong></p>
-<p>背景に色が付き、見出しが大きくなった。<strong>文章は足していない。</strong></p>
-</li>
-<li>
-<p><a href="../demo/02_claude.html"><img alt="Claude が整えたもの" src="../demo/thumb/02_claude.png" /></a></p>
-<p><strong>Claude が整えたもの</strong></p>
-<p>🔴 <strong>ふつうに開くと、元と見分けがつきません。</strong>違いは「発表モード」に出ます（スライド用の短い文を別に用意した）。</p>
-</li>
-<li>
-<p><a href="../demo/03_gemini.html"><img alt="Gemini が整えたもの" src="../demo/thumb/03_gemini.png" /></a></p>
-<p><strong>Gemini が整えたもの</strong></p>
-<p>見出しの下に<strong>要約の一文</strong>を足し、数字をカードにした。いちばん見た目が変わった。</p>
-</li>
-<li>
-<p><a href="../demo/04_notebooklm_slides.pdf"><img alt="NotebookLM が作ったスライド" src="../demo/thumb/nlm_cover.jpg" /></a></p>
-<p>🔴 <strong>NotebookLM が作ったもの</strong>（PDF・12枚）</p>
-<p>HTMLではなく、<strong>スライドになった。</strong>表紙からして別物。渡し方だけ違います（下に説明）。</p>
-</li>
-</ul>
-</div>
-<p>🔴 <strong>違いがいちばん出るのは、発表モードです。</strong>同じ「結論」のスライドを並べます。</p>
-<div class="grid cards">
-<ul>
-<li>
-<p><a href="../demo/00_moto.html"><img alt="元のページの結論" src="../demo/thumb/pm_00_moto.png" /></a></p>
-<p><strong>元のページ</strong></p>
-<p>長い段落が、そのまま1枚に入っている。全6枚。</p>
-</li>
-<li>
-<p><a href="../demo/01_chatgpt.html"><img alt="ChatGPTの結論" src="../demo/thumb/pm_01_chatgpt.png" /></a></p>
-<p><strong>ChatGPT</strong></p>
-<p>🔴 <strong>12月14日に試したときは、文字が小さいままでした。</strong>見た目を整えたぶん、発表モードの文字の拡大が効かなくなっています。全6枚。</p>
-</li>
-<li>
-<p><a href="../demo/02_claude.html"><img alt="Claudeの結論" src="../demo/thumb/pm_02_claude.png" /></a></p>
-<p><strong>Claude</strong></p>
-<p>段落を<strong>箇条書きに分け</strong>、見出しを「結論：提案」に変えた。6枚 → <strong>8枚</strong>に増えた。</p>
-</li>
-<li>
-<p><a href="../demo/03_gemini.html"><img alt="Geminiの結論" src="../demo/thumb/pm_03_gemini.png" /></a></p>
-<p><strong>Gemini</strong></p>
-<p>言いたいことを<strong>1行で上に出し</strong>、色で強調した。全6枚。</p>
-</li>
-<li>
-<p><a href="../demo/04_notebooklm_slides.pdf"><img alt="NotebookLMの結論" src="../demo/thumb/pm_nlm.jpg" /></a></p>
-<p>🔴 <strong>NotebookLM</strong></p>
-<p>図を描き起こし、結論を<strong>1枚の絵</strong>にした。全12枚。</p>
-</li>
-</ul>
-</div>
-<p>🔴 <strong>HTMLの4つは、ふつうに開いた画面ではどれも問題ありません。</strong>この違いは、<strong>発表モードにして初めて分かります。</strong></p>
-<p>🔴 <strong>どれを使っても構いません。</strong>ただ、<strong>出てきたものを開いて確かめるまでが作業です。</strong></p>
-<div class="admonition danger">
-<p class="admonition-title">🔴 作り終わったら、かならず自分で開いて確かめる</p>
-<p>AIは「できました」と言います。<strong>でも、自分では見ていないことがあります。</strong></p>
-<p>同じ頼みごとで、<strong>あるAIはこう書いてきました。</strong></p>
-<blockquote>
-<p>実ブラウザでの最終表示確認は、環境の制約により<strong>未実施</strong>です。</p>
-</blockquote>
-<p>つまり、<strong>作ったが、開いて見てはいない</strong>ということです。
-（別のAIは「<strong>実際に開いて確認しました</strong>」と書いてきました。<strong>AIによって違います。</strong>）</p>
-<p>🔴 <strong>どちらであっても、自分で開いて、発表モードを押して、1枚ずつ見てください。</strong>
-<strong>そこで文字がはみ出していたら、直すのはあなたです。</strong></p>
-<div class="admonition tip">
-<p class="admonition-title">もうひとつ。渡すファイルを間違えないでください</p>
-<p><code>report.html</code> という名前のファイルは、<strong>雛形にも、できあがりにも同じ名前で存在します。</strong></p>
-<p><strong>間違えて雛形を渡すと、AIは雛形のまま整えて返してきます。</strong>
-「ここにタイトル」「ここに書く。」と出てきたら、<strong>渡すファイルを間違えています。</strong></p>
-<p>🔴 <strong>渡す前に、そのファイルをブラウザで開いて、自分たちの文章が入っているか見てください。</strong></p>
-</div>
-</div>
-<div class="admonition note">
-<p class="admonition-title">NotebookLM でスライドを作るときは、渡し方が違います</p>
-<p>NotebookLM（Gemini Notebook）は、<strong>HTMLを受け付けません。</strong></p>
-<p><img alt="サポートされているファイル形式の一覧に html が無い" src="../img/week11/ai_nblm_reject.png" /></p>
-<p>🔴 <strong>文章と図を、別々に渡します。</strong></p>
-<ol>
-<li><code>report.html</code> の<strong>文章をコピー</strong>して、テキストとして保存する（または第10回のノートブックの文章を使う）</li>
-<li><strong>図を右クリックして「画像を保存」</strong>（PNG）</li>
-<li>NotebookLM の「<strong>ソースを追加</strong>」に、<strong>その2つを入れる</strong></li>
-<li>右の「<strong>スライド資料</strong>」を押す</li>
-</ol>
-<p><strong>この手順だと、こうなります。</strong></p>
-<p><img alt="「利用頻度と満足度は比例するという直感的な仮説」というスライド。薄いグレーで「頻度＝満足度？」と右肩上がりの矢印が描かれ、下に「私たちは通常、このような右肩上がりの関係性を無意識に想定します」と書かれている" src="../img/week11/ai_nblm_kasetsu.jpg" /></p>
-<p><img alt="「実際のデータが示す『右肩上がり』の不在」というスライド。自分が作った散布図がそのまま使われ、n=60 と書かれている" src="../img/week11/ai_nblm_jissai.jpg" /></p>
-<p>🔴 <strong>よくできています。</strong>
-1枚目は「<strong>こうだと思っていた</strong>」、2枚目は「<strong>実際はこうだった</strong>」。
-しかも<strong>2枚目はあなたが作った図そのもの</strong>で、<strong>n=60 も正しく入っています。</strong></p>
-<p>🔴 <strong><a href="../demo/04_notebooklm_slides.pdf">12枚ぜんぶをPDFで置いてあります。</a></strong>
-最後の1枚に、こう書いてありました。</p>
-<blockquote>
-<p><strong>データリテラシーとは、グラフの傾向の「不在」から、
-人間の行動に隠された「制約」を読み解く力に他なりません。</strong></p>
-</blockquote>
-<p><strong>真似してよい形です。</strong>「予想」と「実際」を分けて見せると、聞いている人に伝わります。</p>
-<p>⚠️ <strong>ただし、スライドの題名はAIが付け直します。</strong>
-自分たちの問いと合っているか見て、<strong>合っていなければ元に戻してください。</strong></p>
-</div>
-<div class="admonition tip">
-<p class="admonition-title">🔴 AIは、見た目だけでなく中身も見てくれます</p>
-<p>見本の報告書をClaudeに入れたら、<strong>整えたうえで、こう言ってきました。</strong></p>
-<p><img alt="AIが「変えていないが、発表前に確認してほしいところ」として、n=60と回収67件の食い違い、結論の根拠が結果にないこと、題名と中身のずれの3点を挙げている画面" src="../img/week11/ai_claude_check.jpg" /></p>
-<blockquote>
-<ul>
-<li>図1のキャプションは「n＝60」ですが、方法には「回収67件」とあります。</li>
-<li>結論は「自由記述」の結果に触れていますが、<strong>結果のスライドにはその根拠がありません。</strong></li>
-<li>タイトルは「睡眠と学食と住まい」ですが、<strong>報告されているのは学食の利用回数と満足度だけです。</strong></li>
-</ul>
-</blockquote>
-<p>🔴 <strong>これは、質疑で聞かれるところとほぼ同じです。</strong></p>
-<p><strong>この指摘が出てきたら、必ず読んでください。</strong>
-直す時間がなくても、<strong>知っていれば、聞かれたときに答えられます。</strong></p>
-</div>
-<div class="admonition warning">
-<p class="admonition-title">待ち時間に、画面を見ていてはいけません</p>
-<p>大きいファイルなので、<strong>AIによっては数分かかります。</strong></p>
-<p><strong>今日、この作業に使えるのは23分です。</strong>
-🔴 <strong>待っているあいだに、分担（だれがどこを話すか）を決めてしまってください。</strong>
-<strong>それだけで、待ち時間が消えます。</strong></p>
-</div>
-<div class="admonition note">
-<p class="admonition-title">PowerPoint にすると、発表モードは使えなくなります</p>
-<p>PPTXにしたいときは、同じように添付して「<strong>PowerPointにして</strong>」と頼みます。
-ただし<strong>どちらか一方</strong>です。両方は持てません。</p>
-</div>
-<div class="admonition warning">
-<p class="admonition-title">🔴 渡す前に、氏名を消す ―― Colabで1行直すだけです</p>
+<p><strong>AIにHTMLを渡して、発表用に整えてもらえます。</strong>
+🔴 <strong>この順番でやってください。</strong></p>
+<h4 id="1-colab1">手順1　🔴 渡す前に、氏名を消す ―― Colabで1行直すだけです<a class="headerlink" href="#1-colab1" title="Permanent link">&para;</a></h4>
 <p><strong>発表資料に氏名は要りません。</strong>誰が話すかは、<strong>その場に立っていれば分かります。</strong>
 班も、<strong>置き場のフォルダ名で分かります。</strong></p>
 <p><strong>第10回のノートブックの「3. ページの中身を書く」に、この行があります。</strong></p>
@@ -2209,14 +2117,50 @@
 <strong>これをAIに渡してください。</strong></p>
 <p>🔴 <strong>戻す必要はありません。</strong>氏名の入っていないページが、そのまま発表資料になります。</p>
 <p><strong>回答データ（CSV）は渡さないでください。</strong>渡すのは、できあがったページだけです。</p>
-<div class="admonition note">
-<p class="admonition-title">なぜそうするのか</p>
+<details class="note">
+<summary>なぜそうするのか（読まなくても進めます）</summary>
 <p><strong>無料で使えるAIは、入れた文章を学習に使うことがあります。</strong>
 <strong>自分の名前なら自分で決められますが、班員の名前は、自分だけでは決められません。</strong></p>
 <p><strong>外に出す前に、要らない個人情報を落とす。</strong>これは今日の作業の都合ではなく、
 <strong>データを扱う仕事では、どこでもやっていることです。</strong></p>
 <p><strong>そして、落とせるなら落としたままにする。</strong>戻せるかどうかを考えなくて済みます。</p>
+</details>
+<h4 id="2">手順2　🔴 渡すファイルが、自分たちのものか確かめる<a class="headerlink" href="#2" title="Permanent link">&para;</a></h4>
+<p><code>report.html</code> という名前のファイルは、<strong>雛形にも、できあがりにも同じ名前で存在します。</strong></p>
+<p><strong>間違えて雛形を渡すと、AIは雛形のまま整えて返してきます。</strong>
+「ここにタイトル」「ここに書く。」と出てきたら、<strong>渡すファイルを間違えています。</strong></p>
+<p>🔴 <strong>渡す前に、そのファイルをブラウザで開いて、自分たちの文章が入っているか見てください。</strong></p>
+<h4 id="3-ai">手順3　AIに添付して、整えてもらう<a class="headerlink" href="#3-ai" title="Permanent link">&para;</a></h4>
+<p>🔴 <strong>貼り付けるのではなく、<code>report.html</code> のファイルをそのままアップロードしてください。</strong>
+<code>report.html</code> は<strong>図が中に埋め込まれているので、25万文字くらいあります。</strong>
+<strong>コピーして貼る方法は、現実的ではありません。</strong></p>
+<p><strong>頼み方は、これだけで通じます。</strong></p>
+<p><img alt="AIの入力欄に report.html を添付し、「このHTMLを、発表用に見やすくしてください。」と書いた画面" src="../img/week11/ai_attach.png" /></p>
+<p>🔴 <strong>どのAIでも構いません。</strong>ChatGPT・Claude・Gemini・NotebookLM・Copilot、どれでも。</p>
+<div class="admonition info">
+<p class="admonition-title">📄 4つのAIに同じファイルを入れて、ぜんぶ開いて確かめました</p>
+<p>どれがどう変わるかは、<strong><a href="../week11-ai/">第11回 資料 AIによる仕上げ例</a></strong> にまとめてあります。
+<strong>選ぶのに迷ったら、見てください。</strong>迷っていないなら、見なくて構いません。</p>
+<p>🔴 <strong>Copilot（大学のアカウント）は、12月14日に試したときは、添付すると送信ボタンが押せませんでした。</strong>
+<strong>押せなかったら、それはあなたのせいではありません。</strong>別のAIを使ってください。</p>
 </div>
+<div class="admonition warning">
+<p class="admonition-title">待ち時間に、画面を見ていてはいけません</p>
+<p>大きいファイルなので、<strong>AIによっては数分かかります。</strong></p>
+<p><strong>今日、この作業に使えるのは23分です。</strong>
+🔴 <strong>待っているあいだに、分担（だれがどこを話すか）を決めてしまってください。</strong>
+<strong>それだけで、待ち時間が消えます。</strong></p>
+</div>
+<h4 id="4">手順4　🔴 返ってきたら、自分で開いて確かめる<a class="headerlink" href="#4" title="Permanent link">&para;</a></h4>
+<p><strong>AIは「できました」と言います。でも、自分では見ていないことがあります。</strong></p>
+<p>🔴 <strong>自分で開いて、発表モードを押して、1枚ずつ見てください。</strong>
+<strong>そこで文字がはみ出していたら、直すのはあなたです。</strong></p>
+<p><strong>実際、4つのうち1つは、発表モードで文字が小さいままでした。</strong>
+（→ <a href="../week11-ai/">AIによる仕上げ例</a>）</p>
+<div class="admonition note">
+<p class="admonition-title">PowerPoint にすると、発表モードは使えなくなります</p>
+<p>PPTXにしたいときは、同じように添付して「<strong>PowerPointにして</strong>」と頼みます。
+ただし<strong>どちらか一方</strong>です。両方は持てません。</p>
 </div>
 <h4 id="_3">発表モードは、こう出ます<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h4>
 <p>右上の「<strong>発表モード</strong>」を押すと、<strong>見出しごとに1枚ずつ、画面いっぱいに出ます。</strong></p>
@@ -2264,7 +2208,7 @@
 図が読めなければ「図表の適切さ」が伝わらず、文字が読めなければ「限界」を書いたことが伝わらない。
 <strong>デザインの悪さは、そこで点に響きます。</strong></p>
 </div>
-<h4 id="4">よくある「読めない」4つ<a class="headerlink" href="#4" title="Permanent link">&para;</a></h4>
+<h4 id="4_1">よくある「読めない」4つ<a class="headerlink" href="#4_1" title="Permanent link">&para;</a></h4>
 <table>
 <thead>
 <tr>
@@ -2506,13 +2450,13 @@
         
         
           
-          <a href="../week12/" class="md-footer__link md-footer__link--next" aria-label="次: 第12回 報告書の作成">
+          <a href="../week11-ai/" class="md-footer__link md-footer__link--next" aria-label="次: 第11回 資料 AIによる仕上げ例">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 次
               </span>
               <div class="md-ellipsis">
-                第12回 報告書の作成
+                第11回 資料 AIによる仕上げ例
               </div>
             </div>
             <div class="md-footer__button md-icon">
