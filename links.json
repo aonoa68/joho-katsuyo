@@ -1,5 +1,5 @@
 {
-  "_comment": "各回のリンク。値を入れると各週ページの「今日のリンク」に反映される（build_links.py が生成、publish.sh が自動実行）。submit_/quiz_/ai_ はクラス別（gC=木3, sB=金3）。**AIのリンクは必ずクラス別の欄に入れる**（共通欄にすると相手クラスにも見える）。空文字は表示されない。 【2026-11-05】AIのリンクはサイトから外し、Moodleの各コースの「今日使うAI（第N回）」に移した（相手クラスのリンクが見えるのを防ぐため）。ai_gC / ai_sB は空のままにする。",
+  "_comment": "各回のリンク。値を入れると各週ページの「今日のリンク」に反映される（build_links.py が生成、publish.sh が自動実行）。submit_/quiz_/ai_ はクラス別（gC=木3, sB=金3）。**AIのリンクは必ずクラス別の欄に入れる**（共通欄にすると相手クラスにも見える）。空文字は表示されない。 【2026-11-05】AIのリンクはサイトから外し、Moodleの各コースの「今日使うAI（第N回）」に移した（相手クラスのリンクが見えるのを防ぐため）。ai_gC / ai_sB は空のままにする。 【2026-12-14】発表資料の置き場（OneDrive）のリンクもサイトから外し、Moodleの各コースに置いた（サイトは学外からも見えるため）。weeks.11.drive / weeks.13.drive は空のままにする。",
   "moodle_course": {
     "gC": "https://moodle.hokusei.ac.jp/course/view.php?id=25509",
     "sB": "https://moodle.hokusei.ac.jp/course/view.php?id=25502"
