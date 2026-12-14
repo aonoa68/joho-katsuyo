@@ -80,11 +80,69 @@
 
 **実物を置いてあります。**ブラウザで開いて、右上の「発表モード」を押してみてください。
 
-- [元のページ（AIに入れる前）](../demo/00_moto.html)
-- [ChatGPT が整えたもの](../demo/01_chatgpt.html)
-- [Claude が整えたもの](../demo/02_claude.html)
-- [Gemini が整えたもの](../demo/03_gemini.html)
-- 🔴 [**NotebookLM が作ったスライド（PDF・12枚）**](../demo/04_notebooklm_slides.pdf)
+**画像をクリックすると、実物が開きます。**
+
+<div class="grid cards" markdown>
+
+-   [![元のページ](../demo/thumb/00_moto.png)](../demo/00_moto.html)
+
+    **元のページ**（AIに入れる前）
+
+    学生が作ったまま。
+
+-   [![ChatGPT が整えたもの](../demo/thumb/01_chatgpt.png)](../demo/01_chatgpt.html)
+
+    **ChatGPT が整えたもの**
+
+    背景に色が付き、見出しが大きくなった。**文章は足していない。**
+
+-   [![Claude が整えたもの](../demo/thumb/02_claude.png)](../demo/02_claude.html)
+
+    **Claude が整えたもの**
+
+    🔴 **ふつうに開くと、元と見分けがつきません。**違いは「発表モード」に出ます（スライド用の短い文を別に用意した）。
+
+-   [![Gemini が整えたもの](../demo/thumb/03_gemini.png)](../demo/03_gemini.html)
+
+    **Gemini が整えたもの**
+
+    見出しの下に**要約の一文**を足し、数字をカードにした。いちばん見た目が変わった。
+
+</div>
+
+🔴 [**NotebookLM が作ったスライド（PDF・12枚）**](../demo/04_notebooklm_slides.pdf) **も置いてあります。**
+
+🔴 **違いがいちばん出るのは、発表モードです。**同じ「結論」のスライドを並べます。
+
+<div class="grid cards" markdown>
+
+-   [![元のページの結論](../demo/thumb/pm_00_moto.png)](../demo/00_moto.html)
+
+    **元のページ**
+
+    長い段落が、そのまま1枚に入っている。全6枚。
+
+-   [![ChatGPTの結論](../demo/thumb/pm_01_chatgpt.png)](../demo/01_chatgpt.html)
+
+    **ChatGPT**
+
+    🔴 **12月14日に試したときは、文字が小さいままでした。**見た目を整えたぶん、発表モードの文字の拡大が効かなくなっています。全6枚。
+
+-   [![Claudeの結論](../demo/thumb/pm_02_claude.png)](../demo/02_claude.html)
+
+    **Claude**
+
+    段落を**箇条書きに分け**、見出しを「結論：提案」に変えた。6枚 → **8枚**に増えた。
+
+-   [![Geminiの結論](../demo/thumb/pm_03_gemini.png)](../demo/03_gemini.html)
+
+    **Gemini**
+
+    言いたいことを**1行で上に出し**、色で強調した。全6枚。
+
+</div>
+
+🔴 **ふつうに開いた画面は、4つとも問題ありません。**この違いは、**発表モードにして初めて分かります。**
 
 🔴 **どれを使っても構いません。**ただ、**出てきたものを開いて確かめるまでが作業です。**
 
