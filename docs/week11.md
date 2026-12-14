@@ -88,7 +88,7 @@
 
     **元のページ**（AIに入れる前）
 
-    学生が作ったまま。
+    第10回で作ったまま。
 
 -   [![ChatGPT が整えたもの](../demo/thumb/01_chatgpt.png)](../demo/01_chatgpt.html)
 
