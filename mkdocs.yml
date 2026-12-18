@@ -101,6 +101,7 @@ nav:
       - 第13回 プレゼンテーションの実施: week13.md
       - 第13回 資料 評価基準と相互評価: week12-rubric.md
       - 第14回 総復習・まとめ: week14.md
+      - 資料 検証課題の解答例（第6〜11回）: kensho-answers.md
 
 extra_javascript:
   - js/mathjax.js
